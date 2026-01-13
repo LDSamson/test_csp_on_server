@@ -16,6 +16,13 @@ proxy:
     description: "A simple Shiny application."
     container-image: ${CLINSIGHT_IMAGE}
     container-network: test_csp_on_server_default
+  - id: static_page
+    description: "Test static page"
+    container-image: test_static_site
+    container-network: test_csp_on_server_default
+    minimum-seats-available: 5
+    seats-per-container: 5
+    port: 8080
  
 server:
   forward-headers-strategy: native
